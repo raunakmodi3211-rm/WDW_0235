@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ember & Brew | Artisan Café</title>
+  <!-- Google Fonts for a warm, editorial café feel -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <a href="#" class="logo">Ember &amp; Brew</a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Visit Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Banner -->
+  <section class="hero">
+    <div class="hero-content">
+      <p class="hero-tagline">Small-Batch Coffee &amp; Wood-Fired Kitchen</p>
+      <h1>Slow mornings, bold flavors.</h1>
+      <a href="#menu" class="btn">Explore the Menu</a>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu" class="section menu-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Our Menu</h2>
+        <p>Roasted fresh weekly. Ingredients sourced from local farms.</p>
+      </div>
+
+      <div class="menu-grid">
+        <!-- Category 1: Coffee -->
+        <div class="menu-category">
+          <h3>Coffee &amp; Espresso</h3>
+          <div class="menu-item">
+            <div class="item-info">
+              <span class="item-name">House Drip Coffee</span>
+              <span class="item-dots"></span>
+              <span class="item-price">$3.50</span>
+            </div>
+            <p class="item-desc">Single-origin Ethiopian roast with notes of blueberry and cocoa.</p>
+          </div>
+          <div class="menu-item">
+            <div class="item-info">
+              <span class="item-name">Cardamom Latte</span>
+              <span class="item-dots"></span>
+              <span class="item-price">$5.25</span>
+            </div>
+            <p class="item-desc">Double shot of espresso, steamed oat milk, and house cardamom syrup.</p>
+          </div>
+          <div class="menu-item">
+            <div class="item-info">
+              <span class="item-name">Vanilla Cold Brew</span>
+              <span class="item-dots"></span>
+              <span class="item-price">$4.75</span>
+            </div>
+            <p class="item-desc">Steeped for 18 hours, topped with sweet vanilla cold foam.</p>
+          </div>
+          <div class="menu-item">
+            <div class="item-info">
+              <span class="item-name">Flat White</span>
+              <span class="item-dots"></span>
+              <span class="item-price">$4.50</span>
+            </div>
+            <p class="item-desc">Velvety microfoam poured over a rich double ristretto.</p>
+          </div>
+        </div>
+
+        <!-- Category 2: Kitchen & Bakery -->
+        <div class="menu-category">
+          <h3>Kitchen &amp; Bakery</h3>
+          <div class="menu-item">
+            <div class="item-info">
+              <span class="item-name">Sourdough Avocado Toast</span>
+              <span class="item-dots"></span>
+              <span class="item-price">$11.00</span>
+            </div>
+            <p class="item-desc">Whipped ricotta, heirloom tomatoes, chili flakes, and flaky sea salt.</p>
+          </div>
+          <div class="menu-item">
+            <div class="item-info">
+              <span class="item-name">Brown Butter Croissant</span>
+              <span class="item-dots"></span>
+              <span class="item-price">$4.50</span>
+            </div>
+            <p class="item-desc">Hand-laminated, flaky, and baked fresh every morning.</p>
+          </div>
+          <div class="menu-item">
+            <div class="item-info">
+              <span class="item-name">Wild Mushroom Tartine</span>
+              <span class="item-dots"></span>
+              <span class="item-price">$13.50</span>
+            </div>
+            <p class="item-desc">Roasted cremini mushrooms, thyme, garlic aioli, and a poached egg.</p>
+          </div>
+          <div class="menu-item">
+            <div class="item-info">
+              <span class="item-name">Pistachio Rose Cake</span>
+              <span class="item-dots"></span>
+              <span class="item-price">$6.50</span>
+            </div>
+            <p class="item-desc">Tender almond-pistachio sponge with a light mascarpone glaze.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery" class="section gallery-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Inside the Café</h2>
+        <p>A glimpse of our space, our pours, and our plates.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <figure class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=80" alt="Latte art poured in a ceramic cup">
+          <figcaption>Morning Pour</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=80" alt="Freshly baked croissants on a tray">
+          <figcaption>Warm Croissants</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80" alt="Friends enjoying coffee at a wooden table">
+          <figcaption>Weekend Gathering</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=800&q=80" alt="Avocado toast with poached egg">
+          <figcaption>Kitchen Classics</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer: Hours & Location -->
+  <footer id="contact" class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h3>Ember &amp; Brew</h3>
+        <p>Crafting thoughtful coffee and seasonal food in the heart of the neighborhood since 2019.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Hours</h4>
+        <ul>
+          <li><strong>Mon – Fri:</strong> 7:00 AM – 6:00 PM</li>
+          <li><strong>Saturday:</strong> 8:00 AM – 7:00 PM</li>
+          <li><strong>Sunday:</strong> 8:00 AM – 5:00 PM</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Location &amp; Contact</h4>
+        <p>412 Maplewood Avenue<br>Brookside District, Portland, OR</p>
+        <p class="footer-phone">(503) 555-0194<br>hello@emberandbrew.example</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Ember &amp; Brew Café. Built with pure HTML &amp; CSS.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
